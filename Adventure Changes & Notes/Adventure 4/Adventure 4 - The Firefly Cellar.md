@@ -15,3 +15,14 @@ Continue Event 3, run as-is
 **What happened at the end of last session:**  
 
 Liam & Zekton broke into Crinkle's room, found the book, and the other two were running a distraction, but Crinkle noticed! Skip Event 5, switch up the final event since Gailby & Crinkle aren't in possession of the book
+
+### Conclusion
+
+Liam & Zekton open the book, find that a piece of the [[Portal]] stabilization matrix is jammed in the gears of the book. When the piece is removed...stuff starts happening. Reference event #6 in the chapter & run things from there. 
+
+
+**What happened at the end of the last session**
+Shemshime is defeated, 
+Likpop is dead, Zekton & Liodon are unconscious, Liam is alive. What's next?!?
+
+Next session: June 19th. Michael needs a character. 

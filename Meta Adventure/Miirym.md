@@ -2,5 +2,5 @@ Miirym is a bit eccentric. she is constantly distracted by the books and debris 
 
 Miirym has been here for an unknown amount of time. She is an immortal, and has lost track of time over the years. 
 
-Miirym lost her memory of where she came from and that she got in a fight w/ [[Imoryth]]. She'll quickly remember when her connection to her home via [[The Portal]] is restored. 
+Miirym lost her memory of where she came from and that she got in a fight w/ [[Imoryth]]. She'll quickly remember when her connection to her home via [[Portal]] is restored. 
 
