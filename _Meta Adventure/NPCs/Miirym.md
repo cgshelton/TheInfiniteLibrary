@@ -4,3 +4,4 @@ Miirym has been here for an unknown amount of time. She is an immortal, and has 
 
 Miirym lost her memory of where she came from and that she got in a fight w/ [[Imoryth]]. She'll quickly remember when her connection to her home via [[Portal]] is restored. 
 
+[Stat Block](https://5e.tools/bestiary/miirym-cm.html)

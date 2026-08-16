@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Adventure Changes & Notes/Adventure 5/Adventure 5 Conversion Notes.md",
+                "file": "_Meta Adventure/Locations & Items/The Infinite Library.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Adventure 5 Conversion Notes"
+              "title": "The Infinite Library"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -168,40 +170,40 @@
   },
   "active": "3893d8133a93f7a8",
   "lastOpenFiles": [
-    "Meta Adventure/Pre-Adventure 5 Break.md",
-    "Meta Adventure/Portal.md",
-    "Meta Adventure/Imoryth.md",
-    "Meta Adventure/_Bookend Story.md",
-    "Meta Adventure/_Campaign Intro.md",
-    "Meta Adventure/Miirym.md",
-    "Meta Adventure/The Infinite Library.md",
-    "Adventure Changes & Notes/Adventure 5/Adventure 5 Conversion Notes.md",
-    "Adventure Changes & Notes/Adventure 5/Adventure 5 Intro.md",
-    "Adventure Changes & Notes/Adventure 5/What The Merchant remembers.md",
-    "Untitled.md",
-    "Adventure Changes & Notes/Adventure 5",
-    "Magic Items, etc/Ring of the Ram.md",
     "Magic Items, etc/Firefly Cellar Spellbook.md",
-    "Ink/Drawing/2026.5.16 - 9.16am.drawing",
-    "INDEX.base",
-    "Player Characters/Likpop.md",
-    "Adventure Changes & Notes/Adventure 4/Adventure 4 - The Firefly Cellar.md",
-    "Adventure Changes & Notes/Adventure 4/K'tulah.md",
+    "Adventure Changes & Notes/Adventure 5/Session 2.md",
+    "Adventure Changes & Notes/Adventure 5/Adventure 5 Intro.md",
+    "Adventure Changes & Notes/Adventure 5/Adventure 5 Conversion Notes.md",
+    "_Meta Adventure/Final Adventure Go-time Notes.md",
+    "Magic Items, etc/Ring of the Ram.md",
+    "_Meta Adventure/Pre-Adventure 5 Break.md",
     "README.md",
+    "Untitled.md",
+    "INDEX.base",
+    "_Meta Adventure/Locations & Items",
+    "_Meta Adventure/NPCs",
+    "Meta Adventure/Final Adventure",
+    "Adventure Changes & Notes/Adventure 4/Adventure 4 - The Firefly Cellar.md",
+    "_Meta Adventure/_Bookend Story.md",
+    "_Meta Adventure/_Campaign Intro.md",
+    "_Meta Adventure/NPCs/Imoryth.md",
+    "_Meta Adventure/NPCs/Miirym.md",
+    "_Meta Adventure/Locations & Items/Portal.md",
+    "_Meta Adventure/Locations & Items/The Infinite Library.md",
+    "Player Characters/Likpop.md",
+    "Player Characters/Liam.md",
+    "Adventure Changes & Notes/Adventure 1/Adventure 1 - Fistandia's Mansion.md",
     "Adventure Changes & Notes/Adventure 2/Adventure 2 - The Hungry Book.md",
+    "Adventure Changes & Notes/Adventure 5/What The Merchant remembers.md",
+    "Adventure Changes & Notes/Adventure 5",
+    "Ink/Drawing/2026.5.16 - 9.16am.drawing",
+    "Adventure Changes & Notes/Adventure 4/K'tulah.md",
     "Ink/Drawing",
     "Ink",
     "Player Characters/Zekton.md",
     "Player Characters/Liodon.md",
-    "Player Characters/Liam.md",
     "Adventure Changes & Notes/Adventure 2/Amberdune.md",
     "Adaptation Docs/Adventure Changes & Notes/Untitled",
-    "Adventure Changes & Notes/Adventure 4",
-    "Adventure Changes & Notes/Adventure 3",
-    "Adventure Changes & Notes/Adventure 1",
-    "Adventure Changes & Notes/Adventure 2",
-    "Adventure Changes & Notes/Adventure 3/Adventure 3 - Wytchway.md",
-    "Adventure Changes & Notes/Adventure 1/Adventure 1 - Fistandia's Mansion.md",
-    "Session Notes/NPCs.md"
+    "Adventure Changes & Notes/Adventure 4"
   ]
 }
