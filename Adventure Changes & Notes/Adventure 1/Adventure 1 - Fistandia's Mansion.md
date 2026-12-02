@@ -6,7 +6,7 @@ They find themselves standing in the foyer of the mansion, the double doors lead
 **Getting Home**
 There are 7 books hidden across the mansion w/ large letters on their spines, 6 of the books spell out the word ESCAPE, the 7th book, with the letter R on it is held by the mummified remains of a pair of individuals. These individuals also have a piece of the stabilization mechanism in one of their pockets. When the party escapes the mansion, these corpses will also come with them if they haven’t found the piece. 
 
-When the party finds all 6 proper books, assembles them and speaks the word ESCAPE in the foyer in front of the double doors, they are immediately sucked back out of the book and into the infinite library. 
+When the party finds all 6 proper books, assembles them and speaks the word ESCAPE in the foyer in front of the double doors, they are immediately sucked back out of the book and into [[the infinite library]]. 
 
 **The other books are in the following rooms:** 
 

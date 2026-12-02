@@ -1,10 +1,10 @@
 first of all - [[Pre-Adventure 5 Break]]
 
-This adventure begins with the players discovering an entire room that has arrived in [[The Infinite Library]]. The players hear a loud crash from somewhere off in the distance, Miirym investigates. 
+This adventure begins with the players discovering an entire room that has arrived in [[The Infinite Library]]. The players hear a loud crash from somewhere off in the distance, [[Miirym]] investigates. 
 
 She returns a few minutes later and exclaims that she has a brand new discovery! An entire room. This has never happened before, it's only ever been books or bookshelves. 
 
-When the party is ready, Miirym can lead them to the room: 
+When the party is ready, [[Miirym]] can lead them to the room: 
 
 - The room is small, maybe 10 feet square. 
 - It seems like the entire room was ripped from where it was originally, including the walls, floor, and ceiling. 

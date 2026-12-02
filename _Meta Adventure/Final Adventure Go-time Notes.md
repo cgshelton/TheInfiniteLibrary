@@ -4,9 +4,9 @@ The orientation of the library begins to return to normal: The space in the room
 
 That shape is a giant circle. on the walls of this circular room are hundreds of doors leading to hundreds of libraries. Additionally, the room is littered with hundreds of tables, all lit by an everburning lamp sitting in the center.  At this point, the PCs (Well [[Liam]], [[Liodon]], and [[Zekton]] anyway) are all able to locate the door that they fell through, Except [[Bran]].  
 
-At the center of the room, the [[Portal]] has assumed it's correct form. A slowly revolving disc that is rippling with colors and energy. Everyone notices that [[Miirym]] intently staring at this portal, she looks uncomfortable. 
+At the center of the room, the [[Portal]] has assumed it's correct form. A slowly revolving disc that is rippling with colors and energy. Everyone notices that [[Miirym]] intently staring at this [[portal]], she looks uncomfortable. 
 
-As she begins to speak, saying "I remember now...but something doesn't feel right...", her ethereal form is dragged into the portal, with [[Bran]] right behind her. 
+As she begins to speak, saying "I remember now...but something doesn't feel right...", her ethereal form is dragged into the [[portal]], with [[Bran]] right behind her. 
 
-If the party steps through the portal...[[Imoryth's Tower]]
+If the party steps through the [[portal]]...[[Imoryth's Tower]]
 

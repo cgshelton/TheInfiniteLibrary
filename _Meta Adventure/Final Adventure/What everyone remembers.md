@@ -1,0 +1,8 @@
+- Employed by [[Imoryth]]
+- [[Miirym]] left the Tower
+- [[Imoryth]] sent people after her, to hide the pieces of the stabilization matrix
+	- Were told that it's to keep [[Miirym]] from returning and causing harm
+- everyone split up and found a story to hide a piece in
+	- used magic given to them by [[Imoryth]] via scrolls
+- [[Imoryth]] did NOT tell you how to get back out, just to go in and hide the pieces
+- The contents of [[Imoryth's tower]] IS known, provide map...

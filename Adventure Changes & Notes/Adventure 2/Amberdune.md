@@ -1,10 +1,10 @@
 **Bulidings/shops/etc.**
-Amberdune books
+[[Amberdune]] books
 	The Werefolk Work here in shifts, use the info in the adventure.
 Clement's Smithy
-	Clement operates the the Smithy in town, they handle all the blacksmithing needs of Amberdune and surrounding areas, they also serve as an important checkpoint for merchants carrying loads via cart because they offer wheel repairs
+	Clement operates the the Smithy in town, they handle all the blacksmithing needs of [[Amberdune]] and surrounding areas, they also serve as an important checkpoint for merchants carrying loads via cart because they offer wheel repairs
 Milton's General Store
-	Milton and his family operate the general store, which is lavishly stocked due to the location of Amberdune. 
+	Milton and his family operate the general store, which is lavishly stocked due to the location of [[Amberdune]]. 
 The Market
 	The Market is a set of booths encircling the large tree in the center of town. This is a great place to look for unique goods because lots of travelling traders stop by to swap goods
 The Perfect Pint Public House & Inn
